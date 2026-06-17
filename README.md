@@ -1,6 +1,6 @@
 # Suneel Kumar Veluru
 
-Data & AI Architect based in Dallas–Fort Worth, TX.
+Data Engineer & AI Architect based in Dallas–Fort Worth, TX.
 
 I focus on enterprise data platforms, AI-ready lakehouse architecture, metadata-driven RAG, governance-first AI systems, Databricks, Snowflake, Azure, AWS, and data modernization.
 
